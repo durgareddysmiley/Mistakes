@@ -1,2 +1,3 @@
 Mistakes
 see when you are dealing with like [a,b,c,d] == "abcd" it will give wrong but after dry run i am thinking that it will work so be care full wheather the input is list or string 
+ 
